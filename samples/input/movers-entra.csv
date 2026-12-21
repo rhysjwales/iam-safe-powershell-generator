@@ -1,0 +1,13 @@
+﻿UserPrincipalName,OldGroup,NewGroup
+carys.morgan@taffvalley.example,TVS-Finance-Ledger-Post,TVS-Operations-Scheduler
+rhys.evans@taffvalley.example,TVS-Finance-Reports,TVS-Payroll-Reports
+ffion.price@taffvalley.example,TVS-CustomerServices-CRM,TVS-CustomerServices-Quality
+owain.davies@taffvalley.example,TVS-Operations-Fleet,TVS-IT-Ticketing
+seren.rees@taffvalley.example,TVS-Payroll-System,TVS-Finance-Ledger-Read
+gethin.lewis@taffvalley.example,TVS-IT-RemoteSupport,TVS-IT-Server-Admin
+elin.hughes@taffvalley.example,TVS-HR-Portal,TVS-HR-Records
+iwan.thomas@taffvalley.example,TVS-Operations-Warehouse,TVS-Operations-Fleet
+nia.jones@taffvalley.example,TVS-CustomerServices-Telephony,TVS-CustomerServices-Complaints
+dylan.williams@taffvalley.example,TVS-Finance-Approver,TVS-Finance-Reports
+megan.bevan@taffvalley.example,TVS-HR-Recruitment,TVS-HR-Portal
+tomos.prosser@taffvalley.example,TVS-IT-Ticketing,TVS-Operations-Scheduler

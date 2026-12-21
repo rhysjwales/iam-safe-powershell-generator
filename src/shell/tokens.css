@@ -1,0 +1,75 @@
+/*
+ * rhysj.wales unified design tokens (design spec, final, 21 December 2026).
+ * Vendored verbatim for offline /tools/ apps. Fonts use clean system fallbacks so a
+ * strict connect-src 'none' CSP never blocks on font requests. No theme toggle:
+ * the theme follows the operating system via prefers-color-scheme.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* Colour tokens (WCAG 2.1 AA verified), light */
+  --bg: #eef2f5;
+  --surface: #f7fafc;
+  --surface-deep: #dfe6ec;
+  --footer-bg: #091118;
+  --text: #15222c;
+  --text-muted: #4d5d6a;
+  --accent: #1f5f86;
+  --accent-hover: #174a68;
+  --on-accent: #f4f8fb;
+  --border: rgba(21, 34, 44, 0.14);
+  --border-control: #5d6b77;
+  --focus: #1f5f86;
+
+  /* Semantic tool-state tokens, light */
+  --ok: #166534;
+  --warn: #92400e;
+  --danger: #b91c1c;
+  --ok-bg: color-mix(in srgb, var(--ok) 12%, transparent);
+  --warn-bg: color-mix(in srgb, var(--warn) 12%, transparent);
+  --danger-bg: color-mix(in srgb, var(--danger) 12%, transparent);
+
+  /* Medium severity sits between warn and danger: 12% danger tint over the warn colour */
+  --medium: color-mix(in srgb, var(--danger) 12%, var(--warn));
+  --medium-bg: color-mix(in srgb, var(--medium) 12%, transparent);
+  --accent-bg: color-mix(in srgb, var(--accent) 12%, transparent);
+
+  /* Typography */
+  --font-display: Fraunces, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-body: Outfit, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Layout */
+  --container: 1120px;
+  --gutter: 24px;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1a24;
+    --surface: #172633;
+    --surface-deep: #091118;
+    --footer-bg: #091118;
+    --text: #e8eef3;
+    --text-muted: #9fb0bd;
+    --accent: #7fb8dc;
+    --accent-hover: #a6d1ec;
+    --on-accent: #0f1a24;
+    --border: rgba(232, 238, 243, 0.14);
+    --border-control: #7c8b99;
+    --focus: #7fb8dc;
+
+    --ok: #6ee7b7;
+    --warn: #fcd34d;
+    --danger: #fca5a5;
+  }
+}
+
+@media (max-width: 389px) {
+  :root {
+    --gutter: 16px;
+  }
+}

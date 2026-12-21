@@ -1,0 +1,13 @@
+﻿SamAccountName,OldGroup,NewGroup
+carys.morgan,TVS-Finance-Ledger-Post,TVS-Operations-Scheduler
+rhys.evans,TVS-Finance-Reports,TVS-Payroll-Reports
+ffion.price,TVS-CustomerServices-CRM,TVS-CustomerServices-Quality
+owain.davies,TVS-Operations-Fleet,TVS-IT-Ticketing
+seren.rees,TVS-Payroll-System,TVS-Finance-Ledger-Read
+gethin.lewis,TVS-IT-RemoteSupport,TVS-IT-Server-Admin
+elin.hughes,TVS-HR-Portal,TVS-HR-Records
+iwan.thomas,TVS-Operations-Warehouse,TVS-Operations-Fleet
+nia.jones,TVS-CustomerServices-Telephony,TVS-CustomerServices-Complaints
+dylan.williams,TVS-Finance-Approver,TVS-Finance-Reports
+megan.bevan,TVS-HR-Recruitment,TVS-HR-Portal
+tomos.prosser,TVS-IT-Ticketing,TVS-Operations-Scheduler
