@@ -4,7 +4,7 @@ A 100% client-side, zero-upload browser demo that writes PowerShell scripts for 
 
 This is a practical demo of safer scripting practice for movers, leavers, group reports and group clean-up, using fictional **Taff Valley Services** sample data. The tool never runs PowerShell itself: it only writes the script text in this browser tab.
 
-Planned live demo: `rhysj.wales/tools/safe-powershell-generator/`
+Live demo: [https://rhysj.wales/tools/safe-powershell-generator/](https://rhysj.wales/tools/safe-powershell-generator/)
 
 ## Privacy & Security Guarantees
 
@@ -94,7 +94,7 @@ npm run samples
 
 ## Deployment
 
-`vite.config.ts` uses a relative base path (`base: './'`), so the built `dist/` bundle works when dropped under `rhysj.wales/tools/safe-powershell-generator/`.
+The live demo is published at [https://rhysj.wales/tools/safe-powershell-generator/](https://rhysj.wales/tools/safe-powershell-generator/). `vite.config.ts` uses a relative base path (`base: './'`), so the built `dist/` bundle works when dropped under that path.
 
 ## Before running a generated script
 
